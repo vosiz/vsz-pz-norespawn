@@ -1,4 +1,5 @@
 # No Indoor Respawn
+**Moved:** this mod now lives in [vosiz/vsz-pz-mods](https://github.com/vosiz/vsz-pz-mods/tree/main/NoIndoorRespawn). This repository is kept for version 1.0.0 only.
 A Project Zomboid (Build 42) mod that stops zombies from appearing out of thin air inside rooms you have already explored, when zombie respawn is turned off.
 ## Motivation
 Respawn is off, yet after a game update zombies show up inside your cleared base, behind doors nobody opened. This mod keeps them out.
